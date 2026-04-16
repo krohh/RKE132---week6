@@ -69,5 +69,5 @@ random_item = random.choice(shopping_list)
 print(random_item)
 
 
-""" for item in shopping_list:
-    print(item) """
+for item in shopping_list:
+    print(item)
